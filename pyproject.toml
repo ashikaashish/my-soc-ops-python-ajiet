@@ -25,8 +25,11 @@ dev = [
 target-version = "py313"
 line-length = 88
 
+
 [tool.ruff.lint]
-select = ["E", "F", "I", "N", "W"]
+select = ["E", "F", "I", "N", "W", "ANN", "F841"]
+# ANN: flake8-annotations (type hints)
+# F841: unused variable
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
